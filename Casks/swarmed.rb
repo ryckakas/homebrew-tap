@@ -1,8 +1,8 @@
 # The cask release.yml writes to ryckakas/homebrew-tap at every release, with the version and the
 # zip's checksum filled in. Change it here: the next release overwrites the tap's copy.
 cask "swarmed" do
-  version "0.4.28"
-  sha256 "faca18798fe07a6e60eb7c604fc50a3f1acd151d830f20d428b7b6545681b48d"
+  version "0.4.29"
+  sha256 "16b3d76e27b0e10820703f4ba8cab7927ff56b61bf81cd13ee0de33e036bede6"
 
   url "https://github.com/ryckakas/swarmed/releases/download/v#{version}/Swarmed-#{version}-macos-universal.zip"
   name "Swarmed"
